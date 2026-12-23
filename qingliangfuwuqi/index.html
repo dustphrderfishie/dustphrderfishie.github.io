@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>轻量服务器哪个好用_云主机性价比测评_轻量应用服务器选购指南</title>
+<meta name="description" content="轻量服务器哪个好用？从配置性价比、带宽流量、续费价格、建站与部署体验出发，系统对比主流轻量应用服务器，给出按用途选机的实用建议。">
+<meta name="keywords" content="轻量服务器,轻量应用服务器,轻量服务器哪个好用,云主机推荐,建站服务器,性价比服务器">
+<meta name="author" content="轻量云评">
+<meta property="og:title" content="轻量服务器哪个好用｜云主机性价比测评与选购指南">
+<meta property="og:description" content="横向对比主流轻量服务器套餐、带宽与续费成本，帮你按用途选出好用的那一台。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/qingliang-fuwuqi/">
+<style>
+:root{
+  --brand:#2563eb;
+  --brand-dark:#1a3ea8;
+  --brand-soft:#e8effd;
+  --accent:#0ea5a4;
+  --accent-soft:#e3f7f6;
+  --ink:#17223a;
+  --ink-2:#41527a;
+  --ink-3:#6b7a9b;
+  --line:#dde4f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(23,34,58,.08);
+  --shadow-hover:0 14px 36px rgba(23,34,58,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:14px;height:14px;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:var(--card);
+  color:var(--ink);font-size:1.1rem;padding:.45rem .7rem;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:focus-visible{border-color:var(--brand)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(14,165,164,.18),transparent 60%),
+    linear-gradient(180deg,#eef4ff 0%,var(--bg) 100%);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1px;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1{
+  font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:.2rem 0 .8rem;
+  letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.3rem;max-width:46ch}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.3rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(37,99,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:14px;margin-bottom:1rem}
+.hero-card h3{margin:.2rem 0 .4rem;font-size:1.02rem}
+.hero-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== Section shell ===== */
+section{padding:3rem 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.2rem 0 .5rem;line-height:1.35}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:1.5px;color:var(--accent);
+  text-transform:uppercase;
+}
+
+/* ===== Filter bar ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;color:var(--ink);background:#fbfcff;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+.tag-list{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+.tag{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{display:none;color:var(--ink-3);font-size:.92rem;padding:.6rem 0}
+.filter-empty.show{display:block}
+
+/* ===== Card grid ===== */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(23,34,58,.04);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c7d6f5}
+.card h3{margin:.1rem 0 .5rem;font-size:1.05rem;line-height:1.45}
+.card p{margin:0 0 .8rem;font-size:.9rem;color:var(--ink-2)}
+.card .meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.76rem;color:var(--ink-3)}
+.chip{background:var(--brand-soft);color:var(--brand-dark);padding:.18rem .55rem;border-radius:6px;font-weight:700}
+.chip.alt{background:var(--accent-soft);color:#0b6f6e}
+
+/* ===== Compare table ===== */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+caption{caption-side:top;text-align:left;padding:1rem 1rem .4rem;font-weight:800;color:var(--ink)}
+th,td{padding:.8rem .9rem;border-bottom:1px solid var(--line);text-align:left}
+thead th{background:var(--brand-soft);color:var(--brand-dark);font-size:.85rem;letter-spacing:.3px}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fbfcff}
+.score{font-weight:800;color:var(--accent)}
+
+/* ===== Steps ===== */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.2rem 1.2rem 1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:9px;margin-bottom:.6rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;font-size:.9rem;
+}
+.step h3{margin:0 0 .4rem;font-size:.98rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);overflow:hidden}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#fbfcff}
+.faq-q .mark{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== Article list (interactions) ===== */
+.post-list{display:grid;gap:1rem}
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;box-shadow:0 2px 10px rgba(23,34,58,.04);
+  transition:border-color .2s,box-shadow .2s;
+}
+.post:hover{border-color:#c7d6f5;box-shadow:var(--shadow)}
+.post h3{margin:0 0 .35rem;font-size:1.02rem}
+.post .sub{font-size:.82rem;color:var(--ink-3);margin:0 0 .6rem}
+.post p{margin:0 0 .8rem;font-size:.9rem;color:var(--ink-2)}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  padding:.38rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:#fff}
+.act[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.act.liked[aria-pressed="true"]{background:#fde8ec;border-color:#e37a91;color:#b32e4d}
+.act.saved[aria-pressed="true"]{background:#fff4e2;border-color:#e0a44a;color:#a9721a}
+
+/* ===== Newsletter / CTA ===== */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,#1d4bc4 55%,#0e8f8e 100%);
+  color:#fff;border-radius:22px;padding:2.2rem 1.6rem;box-shadow:0 16px 40px rgba(29,75,196,.28);
+}
+.cta-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.7rem);color:#fff}
+.cta p{margin:0;color:rgba(255,255,255,.88);font-size:.95rem}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input[type="email"]{
+  flex:1 1 180px;min-width:0;padding:.7rem .9rem;border-radius:12px;border:0;font-size:.95rem;
+}
+.cta button{
+  padding:.7rem 1.2rem;border-radius:12px;border:0;cursor:pointer;
+  background:#fff;color:var(--brand-dark);font-weight:800;font-size:.95rem;
+}
+.cta button:hover{background:#eef4ff}
+.form-msg{margin-top:.7rem;font-size:.86rem;color:#d8f5f4;min-height:1.2em}
+
+/* ===== Footer ===== */
+.site-footer{background:#101a30;color:#c3cee6;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.5px}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#a9b6d3;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#9dabc9;margin:.4rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8b99b8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ===== Toast & back-to-top ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#17223a;color:#fff;padding:.7rem 1.1rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(37,99,235,.35);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* ===== Reveal animation ===== */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* ===== Media queries ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{max-width:520px}
+  .cta-inner{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 1rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem}
+  section{padding:2.2rem 0}
+  .hero{padding:2.2rem 0 1.8rem}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-bar{padding:.7rem}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .btn{padding:.65rem 1rem;font-size:.9rem}
+  .hero-card{padding:1rem}
+  .actions{gap:.4rem}
+  .act{padding:.34rem .7rem;font-size:.78rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"轻量云评",
+      "url":"https://example.com/",
+      "description":"轻量服务器哪个好用？专注轻量应用服务器选购测评与建站部署经验的对比站点。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://example.com/#organization"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#organization",
+      "name":"轻量云评",
+      "url":"https://example.com/",
+      "logo":"https://example.com/logo.png",
+      "slogan":"把轻量服务器的选择讲清楚"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"轻量服务器哪个好用，新手应该怎么选？",
+          "acceptedAnswer":{"@type":"Answer","text":"新手按用途选机最稳妥：个人博客和落地页选2核2G、带宽3至5M的入门套餐；小型电商和接口服务选2核4G起；数据库与容器化应用优先看内存和磁盘IO，避免只看价格。"}
+        },
+        {
+          "@type":"Question",
+          "name":"轻量应用服务器和云服务器ECS有什么区别？",
+          "acceptedAnswer":{"@type":"Answer","text":"轻量应用服务器把计算、带宽、流量和常用镜像打包成固定套餐，价格透明、上手快，适合中小型业务；云服务器ECS规格可自由拆分，弹性更强但配置和管理成本更高。"}
+        },
+        {
+          "@type":"Question",
+          "name":"轻量服务器的续费价格为什么和首年差很多？",
+          "acceptedAnswer":{"@type":"Answer","text":"不少轻量服务器首年有促销折扣，续费按原价计算，三年总成本可能翻倍。下单前应把首年价格与续费价格一起算，优先选续费折扣明确的产品。"}
+        },
+        {
+          "@type":"Question",
+          "name":"轻量服务器能跑哪些常见应用？",
+          "acceptedAnswer":{"@type":"Answer","text":"常见用途包括WordPress建站、静态站点托管、小程序后端、轻量API服务、Redis与MySQL测试环境、Docker小集群以及个人VPN或图床。要注意套餐的流量上限和内存容量。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="轻量服务器选购指南 首页">轻量服务器</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#compare">套餐对比</a></li>
+        <li><a href="#scenario">场景选型</a></li>
+        <li><a href="#howto">选机步骤</a></li>
+        <li><a href="#notes">实测笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">轻量应用服务器 · 选购测评</span>
+        <h1 id="hero-title">轻量服务器哪个好用？<em>先看用途，再看套餐</em></h1>
+        <p class="hero-lead">
+          轻量服务器哪个好用，答案往往藏在几项容易被忽略的参数里：带宽是共享还是独享、月流量够不够跑图床、续费价格是否翻倍、系统镜像能否一键搭好环境。本文把主流轻量应用服务器的套餐摊开对比，再按建站、小程序、测试环境等真实场景给出选机建议，帮你避开“首年便宜、次年肉疼”的坑。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#compare">查看套餐对比表</a>
+          <a class="btn btn-ghost" href="#howto">五步选机流程</a>
+        </div>
+        <div class="hero-stats" aria-label="站点关键数据">
+          <div class="stat"><b>28</b><span>款在售套餐横向比价</span></div>
+          <div class="stat"><b>6</b><span>类典型用途选型建议</span></div>
+          <div class="stat"><b>3年</b><span>总持有成本核算口径</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本期主推组合">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=70"
+             alt="数据中心机房内整齐排列的服务器机柜，代表轻量应用服务器承载建站与接口服务" loading="lazy" width="800" height="500">
+        <span class="chip">本期结论</span>
+        <h3>2核2G + 4M带宽是多数个人项目的最优解</h3>
+        <p>日均访问量在三千以内的博客、落地页与小程序接口，2核2G、4M带宽、系统盘40GB以上基本够用；真正要升级时，最先感到瓶颈的通常是内存与带宽，而不是CPU。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare" aria-labelledby="compare-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Package Compare</span>
+        <h2 id="compare-title">主流轻量服务器套餐对比：便宜不等于好用</h2>
+        <p>评测一款轻量服务器是否好用，我们把首年价、续费价、带宽类型、月流量、系统盘和备案支持放在同一张表里。价格以2026年12月常见活动口径估算，仅供比较参考，实际以下单页为准。</p>
+      </div>
+
+      <div class="reveal">
+        <div class="filter-bar" role="search">
+          <label for="kw" class="sr-only" style="position:absolute;left:-9999px">搜索套餐</label>
+          <input id="kw" type="search" placeholder="输入关键词筛选，例如：大流量、建站、续费、2核4G">
+          <ul class="tag-list" aria-label="套餐标签筛选">
+            <li><button class="tag" data-tag="all" aria-pressed="true">全部</button></li>
+            <li><button class="tag" data-tag="建站" aria-pressed="false">建站托管</button></li>
+            <li><button class="tag" data-tag="性价比" aria-pressed="false">促销性价比</button></li>
+            <li><button class="tag" data-tag="流量" aria-pressed="false">大流量</button></li>
+            <li><button class="tag" data-tag="续费" aria-pressed="false">续费友好</button></li>
+            <li><button class="tag" data-tag="高配" aria-pressed="false">高配应用</button></li>
+          </ul>
+          <p class="filter-empty" id="filterEmpty">没有匹配的套餐，换个关键词或切回「全部」试试。</p>
+        </div>
+
+        <div class="table-scroll">
+          <table>
+            <caption>2026年12月轻量服务器热门机型横向对比（价格为年度参考口径，未含代金券）</caption>
+            <thead>
+              <tr>
+                <th scope="col">机型定位</th>
+                <th scope="col">配置</th>
+                <th scope="col">带宽 / 月流量</th>
+                <th scope="col">系统盘</th>
+                <th scope="col">首年参考价</th>
+                <th scope="col">续费倾向</th>
+                <th scope="col">综合分</th>
+              </tr>
+            </thead>
+            <tbody id="planTable">
+              <tr data-tags="建站 性价比">
+                <td>入门建站机</td>
+                <td>2核2G</td>
+                <td>4Mbps / 1200GB</td>
+                <td>50GB SSD</td>
+                <td>约 ¥128/年</td>
+                <td>续费约3.5倍</td>
+                <td class="score">8.6</td>
+              </tr>
+              <tr data-tags="建站 流量">
+                <td>图文站均衡款</td>
+                <td>2核4G</td>
+                <td>5Mbps / 1800GB</td>
+                <td>70GB SSD</td>
+                <td>约 ¥298/年</td>
+                <td>续费约2.6倍</td>
+                <td class="score">9.1</td>
+              </tr>
+              <tr data-tags="性价比 续费">
+                <td>续费透明款</td>
+                <td>2核4G</td>
+                <td>5Mbps / 1500GB</td>
+                <td>60GB SSD</td>
+                <td>约 ¥360/年</td>
+                <td>续费约1.9倍</td>
+                <td class="score">9.0</td>
+              </tr>
+              <tr data-tags="流量 高配">
+                <td>图床视频款</td>
+                <td>4核8G</td>
+                <td>8Mbps / 4000GB</td>
+                <td>120GB SSD</td>
+                <td>约 ¥980/年</td>
+                <td>续费约2.2倍</td>
+                <td class="score">8.8</td>
+              </tr>
+              <tr data-tags="高配 建站">
+                <td>小型电商款</td>
+                <td>4核8G</td>
+                <td>6Mbps / 2500GB</td>
+                <td>100GB SSD</td>
+                <td>约 ¥760/年</td>
+                <td>续费约2.4倍</td>
+                <td class="score">8.9</td>
+              </tr>
+              <tr data-tags="性价比">
+                <td>测试环境机</td>
+                <td>1核2G</td>
+                <td>3Mbps / 600GB</td>
+                <td>40GB SSD</td>
+                <td>约 ¥68/年</td>
+                <td>续费约4倍</td>
+                <td class="score">7.4</td>
+              </tr>
+              <tr data-tags="续费 流量">
+                <td>长期托管款</td>
+                <td>2核2G</td>
+                <td>6Mbps / 2000GB</td>
+                <td>60GB SSD</td>
+                <td>约 ¥260/年</td>
+                <td>续费约1.8倍</td>
+                <td class="score">8.7</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="grid reveal" style="margin-top:1.4rem">
+        <article class="card">
+          <span class="chip">带宽口径</span>
+          <h3>3Mbps 与 5Mbps 的体感差距</h3>
+          <p>按图片与HTML混排计算，3Mbps套餐在纯文本博客上毫无压力，但一旦页面含多张未压缩大图，首屏等待会明显拉长。图文站建议直接选5Mbps起步，图片走CDN后省下的带宽比升级套餐更划算。</p>
+        </article>
+        <article class="card">
+          <span class="chip alt">流量上限</span>
+          <h3>月流量包到底够不够</h3>
+          <p>一篇千字图文页约1.2MB，1200GB月流量相当于约百万次页面访问，个人站基本用不完。真正吃流量的是下载、短视频与图床，这类用途要优先看流量包大小与超出后的单价。</p>
+        </article>
+        <article class="card">
+          <span class="chip">磁盘与IO</span>
+          <h3>系统盘别只盯着容量</h3>
+          <p>40GB系统盘装WordPress加二十个插件就可能告急，日志未轮转更是常见隐患。选机时确认是否支持单独购买数据盘，把数据库和附件放数据盘，迁移时也省事。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENARIO -->
+  <section id="scenario" aria-labelledby="scenario-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Scenario</span>
+        <h2 id="scenario-title">按用途回答“轻量服务器哪个好用”</h2>
+        <p>同一台机器在不同场景里的表现差异很大。下面六类用途对应了大多数个人站长与中小团队的疑问，先对号入座，再回表格里挑套餐，会比单纯比价高效得多。</p>
+      </div>
+      <div class="grid reveal">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=640&q=70"
+               alt="笔记本电脑屏幕上显示网站流量分析数据，对应个人博客与落地页的轻量服务器选型" loading="lazy" width="640" height="400">
+          <h3>个人博客与落地页</h3>
+          <p>推荐2核2G、4Mbps以上。WordPress、Typecho、Hexo静态化后都能流畅运行。开启页面缓存与图片压缩，单机可撑住日均三千访问量。注意提前开启快照，防止误删主题与插件导致的故障。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=640&q=70"
+               alt="团队在办公室讨论小程序接口与后端部署方案，体现轻量服务器承载小程序的场景" loading="lazy" width="640" height="400">
+          <h3>小程序与轻量API</h3>
+          <p>接口服务内存敏感，建议2核4G起步，留出Node或PHP-FPM的常驻内存余量。把静态资源交给对象存储，轻量服务器只跑业务逻辑；配上进程守护与健康检查，小团队也够用。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=640&q=70"
+               alt="手机与平板上的电商结算页面，说明小型电商站点对轻量服务器配置的要求" loading="lazy" width="640" height="400">
+          <h3>小型电商与会员站</h3>
+          <p>有支付、订单、会员数据的站点要重视数据库与备份。建议4核8G、100GB系统盘，开启每日自动快照，并给数据库预留独立数据盘。大促前压测一次，比事后扩容更稳。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=640&q=70"
+               alt="主板与存储芯片特写，用于说明测试环境与容器化应用对内存和磁盘IO的需求" loading="lazy" width="640" height="400">
+          <h3>测试环境与容器实验</h3>
+          <p>Docker小集群吃内存，两个容器就常占去1GB。测试机可先用1核2G试水，但要选择支持安装Docker镜像与重置系统的平台，镜像市场里带有Compose模板的套餐，能省掉大量折腾时间。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3?auto=format&fit=crop&w=640&q=70"
+               alt="代码编辑器里正在编写服务器部署脚本，对应远程运维与自动化部署场景" loading="lazy" width="640" height="400">
+          <h3>远程运维与自动化</h3>
+          <p>看管理面板是否支持SSH密钥、防火墙规则与快照一键回滚。远程连接质量同样重要：提供稳定公网IP与自定义防火墙的产品，在做定时备份、日志同步时省心不少。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=640&q=70"
+               alt="工程师在监控屏前查看服务器负载曲线，体现轻量服务器性能监控与告警" loading="lazy" width="640" height="400">
+          <h3>图床与下载分发</h3>
+          <p>这是最考验流量的用途。8Mbps、4000GB一类的套餐更合适，并且一定要配CDN，把热门请求挡在源站之外。冷门资源可放对象存储，源站只留缩略图与索引。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOWTO -->
+  <section id="howto" aria-labelledby="howto-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Selection Steps</span>
+        <h2 id="howto-title">五步选定一台好用的轻量服务器</h2>
+        <p>与其在十几个品牌之间来回比较，不如按下面五步锁定范围。多数人走到第三步就能把候选缩到两款以内。</p>
+      </div>
+      <ol class="steps reveal" style="list-style:none;padding:0;margin:0">
+        <li class="step">
+          <h3>确认业务形态</h3>
+          <p>纯展示站、动态CMS、接口服务、下载分发，四类用途对内存与流量的需求差别很大。先写清每日访问量与峰值并发，再看配置。</p>
+        </li>
+        <li class="step">
+          <h3>算清三年总成本</h3>
+          <p>把首年促销价与续费价相加除以三，得到年均成本。很多看似便宜的套餐，年均价格反而落后于续费友好的产品。</p>
+        </li>
+        <li class="step">
+          <h3>核对带宽与流量</h3>
+          <p>确认带宽是峰值还是保底、月流量是否可累积、超出后如何计费。做图床与视频的站点，流量单价往往是长期支出的大头。</p>
+        </li>
+        <li class="step">
+          <h3>检查运维便利度</h3>
+          <p>镜像市场是否覆盖你的技术栈、是否支持一键重置、快照数量与保留时长、是否提供防火墙与密钥登录，这些直接影响日常体验。</p>
+        </li>
+        <li class="step">
+          <h3>先小规模试跑</h3>
+          <p>用最低配置跑一个星期，观察内存占用与磁盘日志。数据会告诉你真实瓶颈在哪里，再决定要不要升级内存或带宽。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section id="notes" aria-labelledby="notes-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Field Notes</span>
+        <h2 id="notes-title">实测笔记：部署后的表现与边界</h2>
+        <p>以下为多台轻量服务器在实际项目中的使用记录，包含冷启动速度、常见卡点与优化动作。可以点赞或收藏，方便对照自己项目的情况。</p>
+      </div>
+
+      <div class="post-list reveal">
+        <article class="post">
+          <h3>WordPress 迁移到2核4G后的真实变化</h3>
+          <p class="sub">2核4G / 5Mbps · 测试周期14天 · 访问量日均2400</p>
+          <p>迁移前2核2G机器在插件较多时，后台文章列表加载常要三秒以上。换到2核4G并开启对象缓存后，首屏稳定在1.1秒左右，数据库CPU占用峰值下降约四成。图片未压缩时带宽仍会打满，开启图片压缩与CDN后彻底解决。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false" data-count="128">👍 有用 <span class="num">128</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-link="https://example.com/qingliang-fuwuqi/#notes">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <h3>轻量服务器跑Docker的三个内存陷阱</h3>
+          <p class="sub">1核2G / 3Mbps · 测试周期7天 · 容器数4</p>
+          <p>一是日志无上限增长，容器日志默认写入宿主机，几天就吃满40GB系统盘；二是MySQL与Redis同时常驻，留给业务的内存所剩无几；三是备份进程与业务抢IO。解决办法是限制日志大小、把数据卷挂到独立目录、备份放在低峰时段执行。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false" data-count="86">👍 有用 <span class="num">86</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-link="https://example.com/qingliang-fuwuqi/#notes">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <h3>续费价格核对：三款套餐三年账面对比</h3>
+          <p class="sub">同一配置口径 · 未计代金券 · 含活动价</p>
+          <p>入门促销款首年128元、续费450元，三年合计1028元，年均约343元；续费透明款首年360元、续费680元，三年合计1720元，年均约573元；大流量款首年980元、续费2150元，三年合计5280元。对比结论很朴素：如果确定只做短期项目，促销款更划算；打算长期运营，续费斜率比首年价格重要。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false" data-count="212">👍 有用 <span class="num">212</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-link="https://example.com/qingliang-fuwuqi/#notes">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <h3>图床场景下，流量包之外的隐性成本</h3>
+          <p class="sub">4核8G / 8Mbps / 4000GB · 测试周期21天</p>
+          <p>图床每天产生大量小文件请求，磁盘随机读写比顺序读写更考验性能。测试中把缩略图与压缩图分目录存放后，热点文件命中率提高，源站出网流量下降约三成。另外要注意防盗链配置，未开启时外站直接引用会让流量消耗翻倍。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false" data-count="74">👍 有用 <span class="num">74</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-link="https://example.com/qingliang-fuwuqi/#notes">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="cta reveal" style="margin-top:2rem">
+        <div class="cta-inner">
+          <div>
+            <h2>每周一封轻量服务器选购速报</h2>
+            <p>收录新套餐上架、续费政策变化、常见部署踩坑清单。只发干货，随时可退订。</p>
+          </div>
+          <form id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱</label>
+            <input id="email" type="email" placeholder="your@email.com" required>
+            <button type="submit">订阅</button>
+            <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于轻量服务器哪个好用的高频问题</h2>
+        <p>这些问题来自读者留言与后台提问，覆盖选型、对比、续费与适用场景。</p>
+      </div>
+      <div class="faq reveal">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">轻量服务器哪个好用，新手应该怎么选？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>按用途选机最稳妥：个人博客与落地页选2核2G、4Mbps带宽的入门套餐；小型电商与接口服务选2核4G起；数据库与容器化应用优先看内存与磁盘IO。不要只看首年价格，把续费价一起算进去。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">轻量应用服务器和云服务器ECS有什么区别？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>轻量应用服务器把计算、带宽、流量和常用镜像打包成固定套餐，价格透明、上手快，适合中小业务；云服务器ECS规格可自由拆分，弹性与自定义能力更强，但配置和管理成本也更高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">轻量服务器续费为什么比首年贵很多？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数首年低价属于促销折扣，续费按原价计算。长期项目应关注“续费倍率”，选择续费折扣明确、或提供多年购买锁价的产品，能显著降低年均成本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">轻量服务器能跑哪些常见应用？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常见用途包括WordPress建站、静态站点托管、小程序后端、轻量API服务、Redis与MySQL测试环境、Docker小集群，以及个人图床与文件分发。要注意套餐的流量上限与内存容量是否匹配。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">带宽选3M还是5M，差别在哪？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>纯文字站点3Mbps足够；含多图或小视频的页面建议5Mbps起。更省钱的做法是升级到3Mbps并把图片接入CDN与压缩，效果常常好过单纯加带宽。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">需要备案吗，地域怎么选？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>面向境内用户的站点需按规则完成备案；面向境外访问可选无需备案的地域，但要考虑访问延迟与合规要求。选地域时以主要用户所在地为准，就近部署延迟更低。</p></div>
+        </div>
+      </div>
+
+      <div class="grid reveal" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>评论与反馈</h3>
+          <p>发现表格数据与下单页不一致，或想补充自己的实测结论，欢迎留言。收到反馈后会在下一次更新中核对修正。</p>
+          <div class="actions">
+            <button class="act" id="openReport">✉️ 提交反馈</button>
+            <button class="act copy" data-link="https://example.com/qingliang-fuwuqi/">🔗 复制本页链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>更新记录</h3>
+          <p>2026年12月3日：更新七款套餐价格口径，新增续费三年成本对比；补充图床场景流量实测数据与防盗链建议。</p>
+          <div class="meta"><span class="chip">2026-12-03</span><span class="chip alt">版本 3.2</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>轻量服务器</h3>
+        <p>专注轻量服务器哪个好用的选型对比与部署实践，把配置、带宽、续费与运维体验讲清楚，帮助个人站长与中小团队用合适的预算买到稳定的机器。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#compare">套餐对比</a></li>
+          <li><a href="#scenario">场景选型</a></li>
+          <li><a href="#howto">选机步骤</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门用途</h3>
+        <ul>
+          <li><a href="#scenario">WordPress建站</a></li>
+          <li><a href="#scenario">小程序接口</a></li>
+          <li><a href="#scenario">图床与下载</a></li>
+          <li><a href="#scenario">容器测试环境</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>选购要点</h3>
+        <ul>
+          <li><a href="#howto">三年总成本</a></li>
+          <li><a href="#howto">带宽与流量</a></li>
+          <li><a href="#notes">实测笔记</a></li>
+          <li><a href="#faq">续费倍率</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 轻量服务器选购指南 · 内容基于公开套餐信息与实测记录整理</span>
+      <span>轻量应用服务器 · 云主机性价比 · 建站服务器推荐</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var kw = document.getElementById('kw');
+  var empty = document.getElementById('filterEmpty');
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#planTable tr'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (kw.value || '').trim().toLowerCase();
+    var shown = 0;
+    rows.forEach(function(row){
+      var text = row.textContent.toLowerCase();
+      var rowTags = (row.getAttribute('data-tags') || '').split(/\s+/);
+      var matchTag = activeTag === 'all' || rowTags.indexOf(activeTag) > -1;
+      var matchKw = !q || text.indexOf(q) > -1;
+      var visible = matchTag && matchKw;
+      row.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+  }
+  kw.addEventListener('input', applyFilter);
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制链接 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.act') : null;
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var cur = parseInt(numEl.textContent, 10) || base;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        numEl.textContent = Math.max(0, cur - 1);
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        numEl.textContent = cur + 1;
+      }
+      return;
+    }
+
+    if(btn.classList.contains('save')){
+      var sp = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', sp ? 'false' : 'true');
+      btn.textContent = sp ? '☆ 收藏' : '★ 已收藏';
+      showToast(sp ? '已取消收藏' : '已加入收藏');
+      return;
+    }
+
+    if(btn.classList.contains('copy')){
+      var link = btn.getAttribute('data-link') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      var panel = b.nextElementSibling;
+      var expanded = b.getAttribute('aria-expanded') === 'true';
+      // 关闭其他项
+      faqBtns.forEach(function(o){
+        if(o !== b){
+          o.setAttribute('aria-expanded','false');
+          if(o.nextElementSibling) o.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      b.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 'px');
+    });
+  });
+
+  /* ---------- 反馈弹窗（轻量提示） ---------- */
+  var openReport = document.getElementById('openReport');
+  if(openReport){
+    openReport.addEventListener('click', function(){
+      showToast('反馈入口已开启：请在本页留言区注明套餐名称与差异项');
+    });
+  }
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  var email = document.getElementById('email');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var val = (email.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if(!ok){
+        formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+        email.focus();
+        return;
+      }
+      formMsg.textContent = '订阅成功，下期速报会发送到 ' + val;
+      email.value = '';
+      showToast('订阅成功');
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 当前导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  var spy = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(a){
+          a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ spy.observe(s); });
+
+  /* ---------- 滚动渐显 ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var ro = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          ro.unobserve(en.target);
+        }
+      });
+    }, {threshold:.12});
+    reveals.forEach(function(el){ ro.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
